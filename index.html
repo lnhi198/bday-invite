@@ -179,7 +179,7 @@ class Component extends DCLogic {
         this.clearTimers();
         this.setState({ stage: 'open', typed: 0 });
         this.startChase();
-        this._typeStart = setTimeout(() => this.setState({ typed: 1e9 }), 14000);
+        this._typeStart = setTimeout(() => this.setState({ typed: 1e9 }), 12500);
       },
       toPlan: () => { this.clearTimers(); this.setState({ stage: 'card' }); },
       accept: () => this.setState({ stage: 'yes' }),
